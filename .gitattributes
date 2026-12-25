@@ -1,3 +1,6 @@
+# Fins de ligne : toujours LF, y compris sous Windows / WSL
+* text=auto eol=lf
+
 # Fichiers exclus des archives de deploiement (git archive / export)
 /.claude                export-ignore
 /.env.test              export-ignore
