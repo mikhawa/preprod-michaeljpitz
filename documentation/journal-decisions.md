@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-25
+
+### Base de données dédiée aux tests
+**Décision** : Ajouter `dbname_suffix: '_test'` sous `when@test` dans `config/packages/doctrine.yaml`.
+**Raison** : Les tests fonctionnels vident les tables (`TRUNCATE`) et visaient la base de travail `preprod`. Ils utilisent maintenant `preprod_test`.
+**Fichiers** : `config/packages/doctrine.yaml`, `.env.test`.
+
+### Fins de ligne LF imposées
+**Décision** : Ajouter `* text=auto eol=lf` dans `.gitattributes` et convertir les fichiers de travail en LF.
+**Raison** : 167 fichiers en CRLF sur le disque apparaissaient comme modifiés et masquaient les vrais changements.
+**Fichier** : `.gitattributes`.
+
+---
+
 ## 2026-09-09
 
 ### Passage de Mailjet à la messagerie Hostinger (SMTP)
